@@ -2,8 +2,8 @@ schema_version: 1
 
 context:
   name: attrs
-  version: "26.1.0"
-  sha256: d03ceb89cb322a8fd706d4fb91940737b6642aa36998fe130a9bc96c985eff32
+  version: "26.2.0"
+  sha256: 6e19876ece1d8bd5020d0b66478b4142e1e24ba33a98e56124f3fec104b5fcb2
 
 package:
   name: ${{ name|lower }}
